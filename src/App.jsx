@@ -2,7 +2,8 @@ import { useEffect, useState } from 'react'
 import Header from './components/Header'
 import Hero from './components/Hero'
 import AboutSection from './components/AboutSection'
-import { STATS } from './data/parisData'
+import AttractionsSection from './components/AttractionsSection'
+import { ATTRACTIONS, STATS } from './data/parisData'
 
 function App() {
   const [darkMode, setDarkMode] = useState(() => {
@@ -28,6 +29,7 @@ function App() {
           description="Zaplanuj swoją wymarzoną podróż nad Sekwanę. Poznaj ikoniczne zabytki, praktyczne wskazówki dla turystów i mniej znane sekrety stolicy Francji."
         />
         <AboutSection stats={STATS} />
+        <AttractionsSection attractions={ATTRACTIONS} />
       </main>
     </>
   )
