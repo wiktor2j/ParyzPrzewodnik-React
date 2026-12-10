@@ -3,7 +3,11 @@ import Header from './components/Header'
 import Hero from './components/Hero'
 import AboutSection from './components/AboutSection'
 import AttractionsSection from './components/AttractionsSection'
-import { ATTRACTIONS, STATS } from './data/parisData'
+import FaqSection from './components/FaqSection'
+import QuizSection from './components/QuizSection'
+import Footer from './components/Footer'
+import BackToTop from './components/BackToTop'
+import { ATTRACTIONS, FAQ_ITEMS, QUIZ_QUESTIONS, STATS } from './data/parisData'
 
 function App() {
   const [darkMode, setDarkMode] = useState(() => {
@@ -30,7 +34,11 @@ function App() {
         />
         <AboutSection stats={STATS} />
         <AttractionsSection attractions={ATTRACTIONS} />
+        <FaqSection items={FAQ_ITEMS} />
+        <QuizSection questions={QUIZ_QUESTIONS} />
       </main>
+      <Footer />
+      <BackToTop />
     </>
   )
 }

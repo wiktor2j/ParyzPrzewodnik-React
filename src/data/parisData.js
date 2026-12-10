@@ -67,3 +67,57 @@ export const ATTRACTIONS = [
       'Arcydzieło francuskiego gotyku położone na wyspie Île de la Cité na Sekwanie. Jej budowa rozpoczęła się w XII wieku. Katedra słynie z imponujących rozet witrażowych, kamiennych gargulców oraz powieści Victora Hugo.',
   },
 ]
+
+export const FAQ_ITEMS = [
+  {
+    id: 1,
+    question: 'Skąd wzięła się nazwa "Miasto Świateł" (La Ville Lumière)?',
+    answer:
+      'Przydomek ten ma podwójne znaczenie. Po pierwsze, w XVIII wieku Paryż był intelektualnym centrum europejskiego Oświecenia. Po drugie, w 1828 roku jako jedno z pierwszych miast w Europie wprowadził gazowe oświetlenie uliczne na Wielkich Bulwarach.',
+  },
+  {
+    id: 2,
+    question: 'Czy Wieża Eiffla naprawdę zmienia swoją wysokość?',
+    answer:
+      'Tak! Ponieważ wieża jest wykonana z metalu, pod wpływem wysokich temperatur latem metal rozszerza się (zjawisko rozszerzalności cieplnej), przez co konstrukcja może być latem nawet o 15 centymetrów wyższa niż podczas mroźnej zimy.',
+  },
+  {
+    id: 3,
+    question: 'Jak najtaniej i najwygodniej poruszać się po Paryżu?',
+    answer:
+      'Najlepszym środkiem transportu jest paryskie metro oraz piesze spacery wzdłuż Sekwany. Warto zaopatrzyć się w kartę komunikacji miejskiej Navigo Easy lub kupować bilety w aplikacji mobilnej Île-de-France Mobilités. Osoby poniżej 26. roku życia z krajów UE wchodzą za darmo do większości państwowych muzeów (w tym do Luwru)!',
+  },
+]
+
+export const QUIZ_QUESTIONS = [
+  {
+    id: 'q1',
+    question: '1. Nad jaką rzeką leży Paryż?',
+    correctAnswer: 'b',
+    options: [
+      { value: 'a', label: 'Nad Loarą' },
+      { value: 'b', label: 'Nad Sekwaną' },
+      { value: 'c', label: 'Nad Rodanem' },
+    ],
+  },
+  {
+    id: 'q2',
+    question: '2. W którym roku ukończono budowę Wieży Eiffla?',
+    correctAnswer: 'a',
+    options: [
+      { value: 'a', label: 'W 1889 roku' },
+      { value: 'b', label: 'W 1925 roku' },
+      { value: 'c', label: 'W 1789 roku' },
+    ],
+  },
+  {
+    id: 'q3',
+    question: '3. Na ile historycznych dzielnic (arrondissements) podzielony jest Paryż?',
+    correctAnswer: 'b',
+    options: [
+      { value: 'a', label: '12 dzielnic' },
+      { value: 'b', label: '20 dzielnic' },
+      { value: 'c', label: '35 dzielnic' },
+    ],
+  },
+]
