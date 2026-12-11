@@ -1,16 +1,50 @@
-# React + Vite
+# Paryż – Przewodnik Podróżniczy (React + Vite)
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Responsywna aplikacja internetowa poświęcona stolicy Francji, stanowiąca migrację i rozwinięcie statycznej strony podróżniczej do biblioteki **React** z wykorzystaniem **Vite** oraz automatycznego wdrażania przez **GitHub Actions** na **GitHub Pages**.
 
-Currently, two official plugins are available:
+## Opis projektu
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Aplikacja jest przewodnikiem po Paryżu podzielonym na 9 komponentów React z osobnymi arkuszami stylów CSS:
+- **`Header`** – responsywny pasek nawigacji, rozwijane menu mobilne oraz przełącznik trybu jasnego i ciemnego (zapisywany w `localStorage`).
+- **`Hero`** – sekcja powitalna z danymi przekazywanymi przez `props`.
+- **`AboutSection`** – informacje o mieście oraz karty ze statystykami.
+- **`AttractionsSection` i `AttractionCard`** – katalog zabytków z **nową funkcjonalnością** filtrowania po kategorii oraz wyszukiwarką tekstową na żywo opartą o `useState`.
+- **`FaqSection`** – interaktywny akordeon z ciekawostkami i poradami dla turystów.
+- **`QuizSection`** – quiz wiedzy o Paryżu z walidacją odpowiedzi i obliczaniem wyniku końcowego.
+- **`Footer` i `BackToTop`** – stopka z linkami wewnętrznymi i zewnętrznymi oraz przycisk płynnego powrotu na górę strony.
 
-## React Compiler
+## Wykorzystane technologie
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React i JSX** – architektura komponentowa, przekazywanie danych przez `props`, zarządzanie stanem (`useState`, `useEffect`) i obsługa zdarzeń.
+- **JavaScript (ES6+)** – logika filtrowania, walidacji quizu i obsługi interfejsu.
+- **HTML5 i CSS3** – semantyczna struktura, zmienne CSS, układy Flexbox i CSS Grid, tryb ciemny oraz responsywność (Media Queries dla widoków 1366 px i 375–390 px).
+- **Node.js, npm i Vite** – środowisko uruchomieniowe, zarządzanie zależnościami i budowanie wersji produkcyjnej (`dist`).
+- **GitHub Actions i GitHub Pages** – automatyczny pipeline CI/CD (`.github/workflows/deploy.yml`) budujący i publikujący stronę po każdym `git push` na gałąź `main`.
 
-## Expanding the Oxlint configuration
+## Instrukcja uruchomienia projektu lokalnie
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+1. Sklonuj repozytorium:
+   ```bash
+   git clone [https://github.com/wiktor2j/ParyzPrzewodnik-React.git](https://github.com/wiktor2j/ParyzPrzewodnik-React.git)
+   cd ParyzPrzewodnik-React
+   ```
+
+2. Zainstaluj wymagane zależności:
+   ```bash
+   npm install
+   ```
+
+3. Uruchom lokalny serwer deweloperski:
+   ```bash
+   npm run dev
+   ```
+
+4. Aby zbudować wersję produkcyjną aplikacji (katalog `dist`):
+   ```bash
+   npm run build
+   ```
+
+## Linki
+
+- **Repozytorium GitHub:** https://github.com/wiktor2j/ParyzPrzewodnik-React
+- **Opublikowana strona (GitHub Pages):** https://wiktor2j.github.io/ParyzPrzewodnik-React/
